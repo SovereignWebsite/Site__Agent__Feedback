@@ -8,6 +8,12 @@
       "account": "account-a",
       "owner": "dinis-cruz",
       "path": "dinis-cruz/account-a/a.feedback/agent.json"
+    },
+    {
+      "agent": "feedback.c@SovereignWebsite.dinis",
+      "account": "account-c",
+      "owner": "dinis-cruz",
+      "path": "dinis-cruz/account-c/feedback.c/agent.json"
     }
   ]
 }
