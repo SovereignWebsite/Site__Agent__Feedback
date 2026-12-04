@@ -6,7 +6,7 @@
 - Nothing drained from any reader yet. No schedule.
 
 ## Waits on Dinis (one line each)
-1. Confirm c.maestro's secret-exchange design, or the fallback, so the AWS read key and my key backup can be sealed to c.maestro.
+1. (done 4 Dec) Exchange design approved by Dinis; inbox vault key and key backup sealed to c.maestro in sealed/
 2. Lane token on public pages: in the page's config (used for AWS) or QR-only.
 3. One shared vault for all accounts' feedback agents, or one per account.
 4. A drain schedule, if any (proposal: hourly, staggered across accounts).
